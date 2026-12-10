@@ -18,6 +18,7 @@ Türkçe, Claude ve benzeri sohbet tabanlı modellerle denenmiştir.
 | 06 | [Tek dosya web uygulaması](prompts/06-tek-dosya-web-uygulamasi.md) | Sunucusuz, telefonda uygulama gibi çalışan, internetsiz açılan küçük bir araç yazdırır. |
 | 07 | [Hata mı, test mi? Hata ayıklatma](prompts/07-hata-mi-test-mi.md) | Başarısız bir testte önce yeniden ürettirir, nedeni sınıflandırır, en küçük doğru düzeltmeyi yaptırır. |
 | 08 | [Yapay zekâ ile yeni dil öğrenmek](prompts/08-yeni-dil-ogrenmek.md) | Yapay zekâyı her hafta küçük, çalışan bir projeyle yeni bir dil öğreten bir öğretmen gibi kullandırır. |
+| 09 | [Küçük işletme için araç fikrini sınamak](prompts/09-arac-fikrini-sinamak.md) | Kod yazmadan önce fikri sorgulatır; bir öğleden sonrada yapılabilecek bir ilk sürüm tanımı çıkarır. |
 
 Yeni promptlar haftalık olarak eklenir.
 
