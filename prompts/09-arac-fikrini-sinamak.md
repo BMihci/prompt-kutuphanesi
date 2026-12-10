@@ -52,7 +52,7 @@ diye işaretle.
 
 ## Gerçek kullanım
 
-- **[Kafe Stok ve Kasa Defteri](https://github.com/BMihci/kafe-stok-kasa-defteri):** İlk sürümün çekirdeği hızlı satış, gider, gün sonu kasa sayımı ve azalan stok uyarısıydı; çünkü bir kafede her gün yapılan işler bunlar. Gün sonu raporunu paylaşma (v1.1), ürün kategorileri (v1.2) ve aylık özet sonraki sürümlere bırakıldı ve haftalar içinde birer birer eklendi. Uygulama her sürümde tek dosya ve internetsiz kaldı; hesap ve bulut eşitleme hâlâ "şimdilik dışarıda".
+- **[Kafe Stok ve Kasa Defteri](https://github.com/BMihci/kafe-stok-kasa-defteri):** İlk sürümün çekirdeği hızlı satış, gider, gün sonu kasa sayımı ve azalan stok uyarısıydı; çünkü bir kafede her gün yapılan işler bunlar. Gün sonu raporunu paylaşma (v1.1) ve ürün kategorileri (v1.2) sonraki sürümlere bırakıldı ve haftalar içinde birer birer eklendi; aylık özet de sıradaki iş olarak listede. Uygulama her sürümde tek dosya ve internetsiz kaldı; hesap ve bulut eşitleme hâlâ "şimdilik dışarıda".
 - **[Menü Fiyat Hesaplayıcı](https://github.com/BMihci/menu-fiyat-hesaplayici):** Olmazsa olmaz iş "bu ürünü kaça satmalıyım?" sorusuydu: reçete maliyeti, hedef maliyet oranı, KDV ve yuvarlama. "Kendi fiyatını yaz" alanı da ilk sürüme girdi, çünkü kullanıcı çoğu zaman zaten bir fiyatla satıyor. Bu alan sayesinde örnek verilerde Brownie'nin %64 maliyet oranıyla, zarara yakın satıldığı ilk bakışta görünüyor. Yazdırılabilir menü kartı ikinci sürüme (v1.1) kaldı.
 
 ## Uyarlama ipuçları
